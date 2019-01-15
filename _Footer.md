@@ -1,3 +1,2 @@
 k
-
-https://github.com/marmzE/helloplus/wiki/Installation
+[Installation](https://github.com/marmzE/helloplus/wiki/Installation)
