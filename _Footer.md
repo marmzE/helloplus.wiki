@@ -1,2 +1,5 @@
-k
+
 [Installation](https://github.com/marmzE/helloplus/wiki/Installation)
+[Test](https://github.com/marmzE/helloplus/wiki/Test)
+[Manuel d'utilisation](https://github.com/marmzE/helloplus/wiki/Manuel-D'utilisation)
+[Manuel technique](https://github.com/marmzE/helloplus/wiki/Manuel-technique)
